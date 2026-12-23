@@ -13,11 +13,11 @@ export const skillGroups = [
   },
   {
     title: 'Backend',
-    skills: ['Node.js', 'Express.js', 'REST API Development', 'JWT Authentication', 'Authorization', 'Bcrypt'],
+    skills: ['Node.js', 'Express.js', 'REST API Development', 'JWT Authentication', 'Authorization', 'Bcrypt', 'Zod'],
   },
   {
     title: 'Databases',
-    skills: ['MongoDB', 'Mongoose', 'PostgreSQL · learning'],
+    skills: ['PostgreSQL', 'SQL', 'MongoDB', 'Mongoose'],
   },
   {
     title: 'Frontend',
@@ -29,7 +29,7 @@ export const skillGroups = [
   },
   {
     title: 'Tools & Services',
-    skills: ['Git', 'GitHub', 'Postman', 'Vite', 'Cloudinary', 'Clerk', 'Sentry', 'Vercel'],
+    skills: ['Git', 'GitHub', 'Postman', 'Vite', 'Cloudinary', 'Clerk', 'Sentry', 'Vercel', 'Render', 'Neon'],
   },
 ];
 
@@ -55,14 +55,16 @@ export const projects: Project[] = [
     title: 'Expense Tracker',
     subtitle: 'Finance Management Application',
     description:
-      'A full-stack financial management application for tracking income and expenses and viewing financial summaries.',
+      'A full-stack finance management application with a React frontend and a PostgreSQL-backed REST API for managing transactions and viewing financial summaries.',
     features: [
-      'Income and expense transaction management',
-      'JWT authentication, protected routes and user-specific authorization',
-      'Financial dashboard, monthly summaries and Excel report exports',
-      'Automated API tests with Vitest, Supertest and MongoMemoryServer',
+      'Income and expense transaction management with predefined shared categories',
+      'JWT authentication, protected routes and user-specific transaction access',
+      'Financial summaries and monthly income/expense breakdowns using SQL aggregation',
+      'Relational PostgreSQL schema with foreign keys, constraints and indexes',
+      'Request validation with Zod and centralized API error handling',
+      'Deployed frontend on Vercel, backend on Render and database on Neon',
     ],
-    technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Vitest', 'Supertest'],
+    technologies: ['React.js', 'Node.js', 'Express.js', 'PostgreSQL', 'SQL', 'pg', 'JWT', 'Bcrypt', 'Zod'],
     repository: 'https://github.com/RoshanSharmaCode/Expense-Tracker',
     demo: 'https://expense-tracker-tau-roan-42.vercel.app/',
     storageScreenshot: '/manus-storage/expense-tracker_c8d397f6.webp',
