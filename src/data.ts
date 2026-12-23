@@ -64,7 +64,7 @@ export const projects: Project[] = [
     ],
     technologies: ['React.js', 'Node.js', 'Express.js', 'MongoDB', 'Mongoose', 'JWT', 'Vitest', 'Supertest'],
     repository: 'https://github.com/RoshanSharmaCode/Expense-Tracker',
-    demo: 'https://expense-tracker-fqu8.vercel.app/',
+    demo: 'https://expense-tracker-tau-roan-42.vercel.app/',
     storageScreenshot: '/manus-storage/expense-tracker_c8d397f6.webp',
     screenshot: '/project-shots/expense-tracker.webp',
     screenshotAlt: 'Screenshot of the Expense Tracker sign-in screen from its live demo.',
